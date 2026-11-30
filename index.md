@@ -84,7 +84,7 @@ python pipeline/03_dashboard.py   # serves the interactive dashboard on :8050
 If the numbers printed by step 01 do not match the report, the report is wrong — not the
 script.
 
-**Repository:** [github.com/&lt;your-username&gt;/cisc7204-language-project](https://github.com/)
+**Repository:** [github.com/ZIY428/cisc7204-language-project](https://github.com/ZIY428/cisc7204-language-project)
 · **Status:** complete; figures and pipeline reproduce from raw files with no manual step.
 
 ---
@@ -102,7 +102,7 @@ where they cost visual space.
 ## Contact
 
 - University of Macau email: `mc65242@um.edu.mo`
-- Repository: [cisc7204-language-project](https://github.com/)
+- Repository: [cisc7204-language-project](https://github.com/ZIY428/cisc7204-language-project)
 - Course portfolio, 2026/2027 Semester 1
 
 <sub>Figures generated from Glottolog CLDF (CC BY 4.0), WALS Online (CC BY 4.0) and a
